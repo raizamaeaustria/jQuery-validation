@@ -1,0 +1,241 @@
+html {
+  scroll-padding-top: 80px;
+}
+
+body {
+  padding-top: 100px;
+  scroll-behavior: smooth;
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  background-color: #fdfdfd;
+}
+
+.section {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  padding: 60px 20px;
+}
+
+.custom-navbar {
+  background-color: rgba(255, 255, 255, 0.6);
+  backdrop-filter: blur(17px);
+  -webkit-backdrop-filter: blur(17px);
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.bini-logo {
+  height: 65px;
+  width: auto;
+  display: block;
+}
+
+.login-link {
+  margin-left: auto;
+  color: #000;
+  font-weight: 500;
+}
+
+.login-link:hover {
+  color: #555;
+}
+
+#home {
+  background-image: url("bg1.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  color: black;
+}
+
+.text-content {
+  color: #000;
+}
+
+.bini-home-img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+.about-text {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.carousel-item {
+  padding-top: 10px;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #000;
+  position: relative;
+  overflow: hidden;
+}
+
+.intro-slide img {
+  width: 100%;
+  height: 100vh;
+  object-fit: contain;
+}
+
+.carousel-caption {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: 30px;
+  background-color: rgba(0, 0, 0, 0.6);
+  border-radius: 10px;
+  color: #fff;
+  text-align: center;
+  max-width: 100%;
+}
+
+.carousel-caption h2,
+.carousel-caption h5 {
+  font-size: 2.5rem;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.carousel-caption p {
+  font-size: 1.2rem;
+  line-height: 1.6;
+}
+
+.member-slide {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  padding: 20px 40px;
+  background-color: #000;
+  gap: 20px;
+  flex-wrap: nowrap;
+}
+
+.member-slide img {
+  max-height: 70vh;
+  width: auto;
+  object-fit: contain;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(255, 255, 255, 0.3);
+  flex-shrink: 0;
+}
+
+.member-info {
+  color: #fff;
+  max-width: 350px;
+  padding: 15px 20px;
+  background-color: rgba(0, 0, 0, 0.6);
+  border-radius: 10px;
+  font-size: 1.1rem;
+  margin: 0;
+}
+
+.carousel-fade .carousel-item {
+  transition: opacity 1s ease-in-out;
+}
+
+.bini-discography-card {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  transition: transform 0.3s ease;
+}
+
+.bini-discography-card:hover {
+  transform: scale(1.05);
+}
+
+.bini-discography-card .card-img-top {
+  height: 250px;
+  object-fit: cover;
+}
+
+.events-section {
+  background-color: #fff;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.section-title {
+  font-size: 2.5rem;
+  font-weight: bold;
+  margin-bottom: 40px;
+  color: #000;
+}
+
+.event-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+}
+
+.event-card {
+  background-color: #f8f9fa;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  max-width: 400px;
+  padding: 25px;
+  text-align: left;
+}
+
+.event-details h3 {
+  font-size: 1.5rem;
+  margin-bottom: 10px;
+  color: #333;
+}
+
+.event-date,
+.event-location {
+  font-weight: bold;
+  color: #555;
+  margin-bottom: 5px;
+}
+
+.event-desc {
+  font-size: 0.95rem;
+  color: #444;
+}
+
+@media (max-width: 768px) {
+  .carousel-caption h2 {
+    font-size: 1.8rem;
+  }
+
+  .carousel-caption p {
+    font-size: 1rem;
+  }
+
+  .member-slide {
+    flex-direction: column;
+    text-align: center;
+    padding: 20px;
+    gap: 10px;
+  }
+
+  .member-slide img {
+    width: 80%;
+    max-height: 50vh;
+  }
+
+  .member-info {
+    font-size: 0.95rem;
+    max-width: 90%;
+    padding: 10px;
+  }
+
+  .event-grid {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .event-card {
+    width: 90%;
+  }
+}

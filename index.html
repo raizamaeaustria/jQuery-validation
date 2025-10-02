@@ -1,0 +1,625 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Landing Page</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <!-- jQuery -->
+    <script
+      src="https://code.jquery.com/jquery-3.7.1.js"
+      integrity="sha256-eKhayi8LEQwp4NKxN+CfCh+3qOVUtJn3QNZ0TciWLP4="
+      crossorigin="anonymous"
+    ></script>
+
+    <!-- jQuery Validation Plugin -->
+    <script
+      src="https://cdnjs.cloudflare.com/ajax/libs/jquery-validate/1.21.0/jquery.validate.min.js"
+      integrity="sha512-KFHXdr2oObHKI9w4Hv1XPKc898mE4kgYx58oqsc/JqqdLMDI4YjOLzom+EMlW8HFUd0QfjfAvxSL6sEq/a42fQ=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    ></script>
+
+    <link rel="stylesheet" href="index.css" />
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg custom-navbar fixed-top">
+      <div class="container">
+        <a class="navbar-brand" href="#home">
+          <img src="bini.png" alt="BINI Logo" class="bini-logo" />
+        </a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+          aria-controls="navbarNav"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto me-3">
+            <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+            <li class="nav-item">
+              <a class="nav-link" href="#biniCarousel">About Us</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#discography">Discography</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#events">Events</a>
+            </li>
+          </ul>
+          <div class="d-flex align-items-center" style="gap: 0; margin-left: auto;">
+            <a class="nav-link login-link me-1" href="login.html">Login</a>
+            <a class="nav-link login-link" href="#" id="logoutBtn">Logout</a>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Sections -->
+    <section id="home" class="section">
+      <div class="container">
+        <div class="text-end mb-3"></div>
+        <div class="row align-items-center">
+          <div class="col-md-6 text-content text-center text-md-start">
+            <h2 id="userGreeting" class="mb-3 fw-bold text-danger"></h2>
+            <h3>Hi co-Blooms! 2,3 Mabuhay</h3>
+            <p>
+              Where passion meets performance, and every beat celebrates the
+              modern Filipina. Dive into fresh drops, behind-the-scenes moments,
+              and everything that brings you closer to the girls who are
+              redefining pop with purpose. Whether you're here to vibe, support,
+              or simply be inspired, this is your front-row seat to everything
+              BINI.
+            </p>
+          </div>
+          <div class="col-md-6 text-center">
+            <img
+              src="bini_shagidi.jpg"
+              alt="BINI Group Photo"
+              class="img-fluid bini-home-img"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sections -->
+
+    <div
+      id="biniCarousel"
+      class="carousel slide carousel-fade"
+      data-bs-ride="carousel"
+    >
+      <div class="carousel-indicators">
+        <!-- 9 indicators -->
+        <button
+          type="button"
+          data-bs-target="#biniCarousel"
+          data-bs-slide-to="0"
+          class="active"
+          aria-current="true"
+          aria-label="Slide 1"
+        ></button>
+        <button
+          type="button"
+          data-bs-target="#biniCarousel"
+          data-bs-slide-to="1"
+          aria-label="Slide 2"
+        ></button>
+        <button
+          type="button"
+          data-bs-target="#biniCarousel"
+          data-bs-slide-to="2"
+          aria-label="Slide 3"
+        ></button>
+        <button
+          type="button"
+          data-bs-target="#biniCarousel"
+          data-bs-slide-to="3"
+          aria-label="Slide 4"
+        ></button>
+        <button
+          type="button"
+          data-bs-target="#biniCarousel"
+          data-bs-slide-to="4"
+          aria-label="Slide 5"
+        ></button>
+        <button
+          type="button"
+          data-bs-target="#biniCarousel"
+          data-bs-slide-to="5"
+          aria-label="Slide 6"
+        ></button>
+        <button
+          type="button"
+          data-bs-target="#biniCarousel"
+          data-bs-slide-to="6"
+          aria-label="Slide 7"
+        ></button>
+        <button
+          type="button"
+          data-bs-target="#biniCarousel"
+          data-bs-slide-to="7"
+          aria-label="Slide 8"
+        ></button>
+        <button
+          type="button"
+          data-bs-target="#biniCarousel"
+          data-bs-slide-to="8"
+          aria-label="Slide 9"
+        ></button>
+      </div>
+
+      <div class="carousel-inner">
+        <!-- Slide 1: Group Intro -->
+        <div class="carousel-item active">
+          <img src="bini_0t8.jpg" class="d-block w-100" alt="BINI Group" />
+          <div class="carousel-caption text-center">
+            <h2>BINI: Born to Win</h2>
+            <p>
+              BINI is a Filipino girl group composed of Aiah, Colet, Maloi,
+              Gwen, Stacey, Mikha, Jhoanna, and Sheena—eight young women united
+              by sisterhood, artistry, and a shared dream. They first stepped
+              onto the global stage during the pandemic with their debut
+              performance of “Da Coconut Nut,” and have since become one of the
+              most streamed and celebrated acts in P-pop.<br /><br />
+              Their breakout single “Born To Win” in 2021 marked the start of a
+              powerful discography, including fan favorites like “Na Na Na,”
+              “Feel Good,” and “Talaarawan.” In 2023, BINI’s “Pantropiko”
+              exploded with over 170 million streams, followed by “Salamin,
+              Salamin” and “Karera,” each surpassing 100 million. Their 2024
+              release “Cherry On Top” added another 54 million streams to their
+              growing legacy.<br /><br />
+              With over 1 billion total streams and sold-out shows—including
+              their landmark “Grand BINIverse” concert at Araneta Coliseum—BINI
+              continues to redefine what it means to be a modern Filipina in
+              music. Their latest single “BINI Twice” is a bold reminder of
+              their evolution, creativity, and unstoppable rise.<br /><br />
+              More than just performers, BINI is a movement—celebrating
+              connection, confidence, and the vibrant spirit of youth. With
+              every beat, they invite BLOOMS to grow with them.
+            </p>
+          </div>
+        </div>
+
+        <!-- Slide 2: Aiah -->
+        <div class="carousel-item">
+          <div
+            class="d-flex justify-content-center align-items-center"
+            style="height: 100vh"
+          >
+            <img src="aiah.jpg" class="me-4" style="height: 500px" alt="Aiah" />
+            <div
+              class="text-start text-light bg-dark bg-opacity-50 p-3 rounded"
+            >
+              <h5>BINI Aiah</h5>
+              <p>
+                Mariah Queen Arceta <br />
+                Sub-Vocal | Main-Rapper<br />Birthday: January 27, 2001
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Repeat for other members -->
+        <div class="carousel-item">
+          <div
+            class="d-flex justify-content-center align-items-center"
+            style="height: 100vh"
+          >
+            <img
+              src="colet.jpg"
+              class="me-4"
+              style="height: 500px"
+              alt="Colet"
+            />
+            <div
+              class="text-start text-light bg-dark bg-opacity-50 p-3 rounded"
+            >
+              <h5>BINI Colet</h5>
+              <p>
+                Ma. Nicolette Vergara <br />
+                Main Vocal | Lead Dancer | Ace of the Group <br />Birthday:
+                September 14, 2001
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="carousel-item">
+          <div
+            class="d-flex justify-content-center align-items-center"
+            style="height: 100vh"
+          >
+            <img
+              src="maloi.jpg"
+              class="me-4"
+              style="height: 500px"
+              alt="Maloi"
+            />
+            <div
+              class="text-start text-light bg-dark bg-opacity-50 p-3 rounded"
+            >
+              <h5>BINI Maloi</h5>
+              <p>
+                Mary Loi Yves Ricalde<br />
+                Main Vocal<br />Birthday: May 27, 2002
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="carousel-item">
+          <div
+            class="d-flex justify-content-center align-items-center"
+            style="height: 100vh"
+          >
+            <img
+              src="gwenny.jpg"
+              class="me-4"
+              style="height: 500px"
+              alt="Gwen"
+            />
+            <div
+              class="text-start text-light bg-dark bg-opacity-50 p-3 rounded"
+            >
+              <h5>BINI Gwen</h5>
+              <p>
+                Gweneth L. Apuli <br />
+                Lead Dancer | Lead Vocal | Lead Rapper<br />Birthday: June 19,
+                2003
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="carousel-item">
+          <div
+            class="d-flex justify-content-center align-items-center"
+            style="height: 100vh"
+          >
+            <img
+              src="stacey.jpg"
+              class="me-4"
+              style="height: 500px"
+              alt="Stacey"
+            />
+            <div
+              class="text-start text-light bg-dark bg-opacity-50 p-3 rounded"
+            >
+              <h5>BINI Stacey</h5>
+              <p>
+                Lindtsey Stacey Aubrey C. Sevilleja <br />
+                Lead Rapper | Sub-Vocal<br />Birthday: July 13, 2003
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="carousel-item">
+          <div
+            class="d-flex justify-content-center align-items-center"
+            style="height: 100vh"
+          >
+            <img
+              src="mikha.jpg"
+              class="me-4"
+              style="height: 500px"
+              alt="Mikha"
+            />
+            <div
+              class="text-start text-light bg-dark bg-opacity-50 p-3 rounded"
+            >
+              <h5>BINI Mikha</h5>
+              <p>
+                Mikhaela Janna J. Lim <br />
+                Main Rapper | Sub-Vocal | Lead Dancer<br />Birthday: November 8,
+                2003
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="carousel-item">
+          <div
+            class="d-flex justify-content-center align-items-center"
+            style="height: 100vh"
+          >
+            <img
+              src="jhoanna.jpg"
+              class="me-4"
+              style="height: 500px"
+              alt="Jhoanna"
+            />
+            <div
+              class="text-start text-light bg-dark bg-opacity-50 p-3 rounded"
+            >
+              <h5>BINI Jhoanna</h5>
+              <p>
+                Jhoanna Christine B. Robles <br />
+                Leader | Lead Vocal<br />Birthday: January 26, 2004
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="carousel-item">
+          <div
+            class="d-flex justify-content-center align-items-center"
+            style="height: 100vh"
+          >
+            <img
+              src="sheena.jpg"
+              class="me-4"
+              style="height: 500px"
+              alt="Sheena"
+            />
+            <div
+              class="text-start text-light bg-dark bg-opacity-50 p-3 rounded"
+            >
+              <h5>BINI Sheena</h5>
+              <p>
+                Sheena Mae Catacutan <br />
+                Main Dancer | Sub-Vocal<br />Birthday: May 9, 2004
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Controls -->
+      <button
+        class="carousel-control-prev"
+        type="button"
+        data-bs-target="#biniCarousel"
+        data-bs-slide="prev"
+      >
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Previous</span>
+      </button>
+      <button
+        class="carousel-control-next"
+        type="button"
+        data-bs-target="#biniCarousel"
+        data-bs-slide="next"
+      >
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Next</span>
+      </button>
+    </div>
+
+    <section id="discography" class="section bg-light py-5">
+      <div class="container">
+        <h2 class="text-center mb-5">BINI Discography</h2>
+        <div class="row g-4 justify-content-center">
+          <!-- Card 1 -->
+          <div class="col-md-6 col-lg-3">
+            <div class="card bini-discography-card">
+              <img
+                src="born-to-win.jpg"
+                class="card-img-top"
+                alt="Born to Win"
+              />
+              <div class="card-body">
+                <h5 class="card-title">Born to Win</h5>
+                <p class="card-text">
+                  Debut single that launched BINI’s empowering sound.
+                </p>
+                <a
+                  href="https://open.spotify.com/album/6UosvNuBbdlieCavmzUlq5?si=sfel2kNYSFmFg2BA4rFgpQ"
+                  class="btn btn-primary"
+                  >Listen</a
+                >
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="col-md-6 col-lg-3">
+            <div class="card bini-discography-card">
+              <img src="NaNaNa.jpg" class="card-img-top" alt="Na Na Na" />
+              <div class="card-body">
+                <h5 class="card-title">Na Na Na</h5>
+                <p class="card-text">
+                  A playful anthem of joy and youthful energy.
+                </p>
+                <a
+                  href="https://open.spotify.com/track/4aqkICleG6HLRc2ygpWqN1?si=04193bd382734d57"
+                  class="btn btn-primary"
+                  >Listen</a
+                >
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="col-md-6 col-lg-3">
+            <div class="card bini-discography-card">
+              <img src="feel good.jpg" class="card-img-top" alt="Feel Good" />
+              <div class="card-body">
+                <h5 class="card-title">Feel Good</h5>
+                <p class="card-text">
+                  A breezy track that radiates positivity and charm.
+                </p>
+                <a
+                  href="https://open.spotify.com/track/4ugPBlOXJtKOkOxQRQpUVE?si=102fbcc897ca450c"
+                  class="btn btn-primary"
+                  >Listen</a
+                >
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 4 -->
+          <div class="col-md-6 col-lg-3">
+            <div class="card bini-discography-card">
+              <img src="pantropiko.jpg" class="card-img-top" alt="Pantropiko" />
+              <div class="card-body">
+                <h5 class="card-title">Pantropiko</h5>
+                <p class="card-text">The viral summer hit that defined 2023.</p>
+                <a
+                  href="https://open.spotify.com/track/6Csrqur3IfnVp0EtHskjMw?si=424ba39735ab431e"
+                  class="btn btn-primary"
+                  >Listen</a
+                >
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 5 -->
+          <div class="col-md-6 col-lg-3">
+            <div class="card bini-discography-card">
+              <img
+                src="salamin_salamin.jpg"
+                class="card-img-top"
+                alt="Salamin, Salamin"
+              />
+              <div class="card-body">
+                <h5 class="card-title">Salamin, Salamin</h5>
+                <p class="card-text">
+                  A bold reflection of self-worth and identity.
+                </p>
+                <a
+                  href="https://open.spotify.com/track/1iIJtD9hkzw4ZHfR7ND9yb?si=598f9bc6522544a1"
+                  class="btn btn-primary"
+                  >Listen</a
+                >
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 6 -->
+          <div class="col-md-6 col-lg-3">
+            <div class="card bini-discography-card">
+              <img src="karera.jpg" class="card-img-top" alt="Karera" />
+              <div class="card-body">
+                <h5 class="card-title">Karera</h5>
+                <p class="card-text">
+                  A high-energy track about chasing dreams.
+                </p>
+                <a
+                  href="https://open.spotify.com/track/6xfsvHFXr8GgRzaFAkmjAY?si=bcf2bf3fc36a496c"
+                  class="btn btn-primary"
+                  >Listen</a
+                >
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 7 -->
+          <div class="col-md-6 col-lg-3">
+            <div class="card bini-discography-card">
+              <img
+                src="cherry_on _top.jpg"
+                class="card-img-top"
+                alt="Cherry On Top"
+              />
+              <div class="card-body">
+                <h5 class="card-title">Cherry On Top</h5>
+                <p class="card-text">
+                  Sweet, stylish, and confidently—Track is playful, polished,
+                  and powerful.
+                </p>
+                <a
+                  href="https://open.spotify.com/track/6EpoDm2IoOkTfcPkNwhf07?si=5c54ca848ef94d90"
+                  class="btn btn-primary"
+                  >Listen</a
+                >
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 8 -->
+          <div class="col-md-6 col-lg-3">
+            <div class="card bini-discography-card">
+              <img
+                src="blink_twice.jpg"
+                class="card-img-top"
+                alt="Blink Twice"
+              />
+              <div class="card-body">
+                <h5 class="card-title">Blink Twice</h5>
+                <p class="card-text">
+                  Their latest single—bold, fresh, and unstoppable.
+                </p>
+                <a
+                  href="https://open.spotify.com/track/5nVby0RIRtqFSYN5TDDGeb?si=48e0a62536844c9d"
+                  class="btn btn-primary"
+                  >Listen</a
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="events" class="events-section">
+      <div class="container">
+        <h2 class="section-title">Upcoming Events</h2>
+        <div class="event-grid">
+          <!-- Event 1 -->
+          <div class="event-card">
+            <div class="event-details">
+              <h3>Filipino Music Awards 2025</h3>
+              <p class="event-date">October 21, 2025</p>
+              <p class="event-location">Mall of Asia Arena</p>
+              <p class="event-desc">
+                BINI will perform live at the Filipino Music Awards—expect a
+                powerful set and unforgettable red carpet moments!
+              </p>
+            </div>
+          </div>
+
+          <!-- Event 2 -->
+          <div class="event-card">
+            <div class="event-details">
+              <h3>BINIfied Concert</h3>
+              <p class="event-date">November 29, 2025</p>
+              <p class="event-location">Philippine Arena</p>
+              <p class="event-desc">
+                The biggest BINI concert yet! Join thousands of BLOOMs for a
+                night of high-energy performances and surprises.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+    <button onclick="logout()" class="btn btn-outline-danger ms-3"></button>
+
+    <script>
+  const user = localStorage.getItem("loggedInUser");
+  if (user) {
+    document.getElementById("userGreeting").textContent =
+      "Welcome, " + user + "! Hi co-Blooms!";
+  } else {
+    window.location.href = "login.html";
+  }
+
+  
+  document.getElementById("logoutBtn").addEventListener("click", function () {
+    localStorage.removeItem("loggedInUser");
+    window.location.href = "login.html";
+  });
+  
+</script>
+    </script>
+  </body>
+</html>
